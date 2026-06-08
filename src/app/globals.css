@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #f8f3ea;
+  --color-sand: #eadfcf;
+  --color-sky: #e8f3f5;
+  --color-sea: #447f8f;
+  --color-forest: #406f69;
+  --color-orange: #be8a61;
+  --color-apricot: #f1d5bc;
+  --color-bark: #25343a;
+  --color-wood: #8a715f;
+  --shadow-soft: 0 24px 64px rgba(37, 52, 58, 0.12);
+  --shadow-leaf: 0 14px 34px rgba(68, 127, 143, 0.22);
+  --font-sans: -apple-system, BlinkMacSystemFont, "Hiragino Sans",
+    "Hiragino Kaku Gothic ProN", "Yu Gothic", YuGothic, Meiryo, sans-serif;
+  --font-serif: "Yu Mincho", YuMincho, "Hiragino Mincho ProN",
+    "Hiragino Mincho Pro", "Noto Serif JP", serif;
+}
+
+:root {
+  color-scheme: light;
+  background: #f8f3ea;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  background: #f8f3ea;
+  color: #25343a;
+  padding-bottom: 82px;
+  overflow-x: hidden;
+  text-rendering: optimizeLegibility;
+}
+
+.paper-texture {
+  background-image:
+    radial-gradient(circle at 18% 20%, rgba(68, 127, 143, 0.05) 0 1px, transparent 1px),
+    radial-gradient(circle at 76% 72%, rgba(138, 113, 95, 0.05) 0 1px, transparent 1px);
+  background-size: 22px 22px, 28px 28px;
+}
+
+.menu-card {
+  box-shadow: 0 16px 44px rgba(37, 52, 58, 0.07);
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 58px rgba(52, 45, 37, 0.12);
+}
+
+@media (min-width: 768px) {
+  body {
+    padding-bottom: 0;
+  }
+}
+
+section[id] {
+  scroll-margin-top: 86px;
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: rgba(68, 127, 143, 0.22);
+}
